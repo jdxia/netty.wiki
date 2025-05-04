@@ -7,7 +7,7 @@
 
 控制台执行
 ```
-mvn clean install -DskipTests
+mvn clean compile -Dmaven.test.skip=true -DskipTests=true -Dmaven.javadoc.skip=true
 ```
 
 # 运行
