@@ -1,8 +1,9 @@
 # 搭建
 修改parent的pom.xml中的compiler
 ```
-<maven.compiler.source>17</maven.compiler.source>
-<maven.compiler.target>17</maven.compiler.target>
+<properties>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
 ```
 
 控制台执行
