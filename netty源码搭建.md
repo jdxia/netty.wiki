@@ -2,8 +2,8 @@
 修改parent的pom.xml中的compiler
 ```
 <properties>
-    <maven.compiler.source>17</maven.compiler.source>
-    <maven.compiler.target>17</maven.compiler.target>
+    <maven.compiler.source>1.8</maven.compiler.source>
+    <maven.compiler.target>1.8</maven.compiler.target>
 ```
 
 注释掉xml中一下test工程
@@ -38,17 +38,15 @@
 <artifactId>maven-checkstyle-plugin</artifactId>
 ```
 
-<img width="1568" height="780" alt="image" src="https://github.com/user-attachments/assets/3fff48bc-3880-4b09-885c-d4282fd1d10b" />
-
-<img width="1128" height="1348" alt="image" src="https://github.com/user-attachments/assets/3aca0dc7-6a2d-45eb-bc4f-2a43b7c80713" />
-
+<img width="1064" height="1658" alt="image" src="https://github.com/user-attachments/assets/13afb294-1a36-4bed-921a-6b166f077805" />
 
 控制台执行
 ```
+# 切换对应jdk版本
 mvn clean compile -Dmaven.test.skip=true -DskipTests=true -Dmaven.javadoc.skip=true
 ```
 
-虚拟机参数
+虚拟机参数, jdk8以上需要
 
 ```
 -Dio.netty.tryReflectionSetAccessible=true --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED --add-opens java.base/java.math=ALL-UNNAMED --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.base/java.nio=ALL-UNNAMED --add-opens java.base/java.security=ALL-UNNAMED --add-opens java.base/java.text=ALL-UNNAMED --add-opens java.base/java.time=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/jdk.internal.access=ALL-UNNAMED --add-opens java.base/jdk.internal.misc=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED --add-opens java.base/jdk.internal.perf=ALL-UNNAMED --add-exports java.base/jdk.internal.perf=ALL-UNNAMED --add-opens java.management/sun.management.counter.perf=ALL-UNNAMED --add-opens java.management/sun.management.counter=ALL-UNNAMED --add-exports java.base/jdk.internal.vm=ALL-UNNAMED
