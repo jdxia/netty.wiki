@@ -40,6 +40,9 @@
 
 <img width="1064" height="1658" alt="image" src="https://github.com/user-attachments/assets/13afb294-1a36-4bed-921a-6b166f077805" />
 
+<img width="1524" height="466" alt="image" src="https://github.com/user-attachments/assets/1c8025b2-8f77-4808-9513-16d5f4aad130" />
+
+
 控制台执行
 ```
 # 切换对应jdk版本
