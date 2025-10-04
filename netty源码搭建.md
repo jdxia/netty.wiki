@@ -6,6 +6,16 @@
     <maven.compiler.target>17</maven.compiler.target>
 ```
 
+注册一些maven插件
+```
+<artifactId>maven-checkstyle-plugin</artifactId>
+```
+
+<img width="1568" height="780" alt="image" src="https://github.com/user-attachments/assets/3fff48bc-3880-4b09-885c-d4282fd1d10b" />
+
+<img width="1128" height="1348" alt="image" src="https://github.com/user-attachments/assets/3aca0dc7-6a2d-45eb-bc4f-2a43b7c80713" />
+
+
 控制台执行
 ```
 mvn clean compile -Dmaven.test.skip=true -DskipTests=true -Dmaven.javadoc.skip=true
