@@ -6,7 +6,34 @@
     <maven.compiler.target>17</maven.compiler.target>
 ```
 
-注册一些maven插件
+注释掉xml中一下test工程
+```
+    <module>tarball</module>
+    <module>transport</module>
+<!--    <module>transport-native-unix-common-tests</module>-->
+    <module>transport-native-unix-common</module>
+    <module>transport-native-epoll</module>
+    <module>transport-native-kqueue</module>
+    <module>transport-rxtx</module>
+    <module>transport-sctp</module>
+    <module>transport-udt</module>
+    <module>handler</module>
+    <module>handler-proxy</module>
+    <module>example</module>
+<!--    <module>testsuite</module>-->
+<!--    <module>testsuite-autobahn</module>-->
+<!--    <module>testsuite-http2</module>-->
+<!--    <module>testsuite-osgi</module>-->
+<!--    <module>testsuite-shading</module>-->
+<!--    <module>testsuite-native-image</module>-->
+<!--    <module>testsuite-native-image-client</module>-->
+<!--    <module>transport-blockhound-tests</module>-->
+    <module>microbench</module>
+    <module>bom</module>
+  </modules>
+```
+
+注释一些maven插件
 ```
 <artifactId>maven-checkstyle-plugin</artifactId>
 ```
